@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixi Video</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="preview" width="1280" height="720"></canvas>
+      <p id="frame-info">
+        Frame
+        <span id="current-frame">XXX</span>/<span id="all-frame">XXX</span>
+      </p>
+      <div class="controls-container">
+        <button id="play">Play / Pause</button>
+        <button id="stop">Stop</button>
+      </div>
+      <div class="controls-container">
+        <button id="forward">Forward</button>
+        <button id="backward">Backward</button>
+      </div>
+      <div class="controls-container">
+        <button id="seek">Seek</button>
+        <input type="text" name="" id="" />
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
